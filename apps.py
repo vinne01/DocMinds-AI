@@ -159,7 +159,7 @@ def apply_custom_css():
     /* Chat Messages */
 
     [data-testid="stChatMessage"] {
-        background: #172338;
+        background: yellow;
         border: 1px solid #334155;
         border-radius: 16px;
         padding: 18px;
