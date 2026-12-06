@@ -178,13 +178,13 @@ def apply_custom_css():
     /* Chat Input */
 
     [data-testid="stChatInput"] {
-        border-color: #7C3AED;
+        border-color: yellow;
     }
 
     /* Expanders */
 
     [data-testid="stExpander"] {
-        background: #172338;
+        background: yellow;
         border: 1px solid #334155;
         border-radius: 12px;
     }
