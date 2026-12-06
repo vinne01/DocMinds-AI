@@ -5,6 +5,13 @@
 Built using Python, Streamlit, Google Gemini API, and FAISS, the application helps users retrieve relevant information from uploaded documents and generate intelligent, context-aware answers.
 
 Instead of manually searching through lengthy PDF files, users can simply upload their documents and ask questions.
+## 🚀 Live Demo
+
+Try DocuMind AI here:
+
+**[Open DocuMind AI – Live Application](https://chattwithpdfss.streamlit.app/)**
+
+Upload your PDF documents, ask questions, and get AI-powered answers instantly.
 
 ## 🚀 Features
 
