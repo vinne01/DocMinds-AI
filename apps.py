@@ -968,7 +968,7 @@ def main():
 
         © 2026 DocuMind AI
 
-        Built By Vinay.Maurya.
+        Built By Vinay.Kr.Maurya.
 
     </div>
     """, unsafe_allow_html=True)
