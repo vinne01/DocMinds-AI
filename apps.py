@@ -63,6 +63,9 @@ def apply_custom_css():
         background: pink;
         color: #F8FAFC;
     }
+    .st-emotion-cache-1tfdfrn{
+        background-color: rgb(36, 79, 180) !important;
+    }
 
     /* Main Container */
 
