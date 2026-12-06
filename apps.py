@@ -60,7 +60,7 @@ def apply_custom_css():
     /* Main Background */
 
     .stApp {
-        background: white;
+        background: pink;
         color: #F8FAFC;
     }
 
