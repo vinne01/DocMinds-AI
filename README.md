@@ -11,7 +11,7 @@ Try DocuMind AI here:
 
 **[Open DocuMind AI – Live Application](https://chattwithpdfss.streamlit.app/)**
 
-Upload your PDF documents, ask questions, and get AI-powered answers instantly.
+Upload your PDF documents, ask questions,and get AI-powered answers instantly.
 
 ## 🚀 Features
 
